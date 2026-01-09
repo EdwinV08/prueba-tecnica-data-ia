@@ -1,0 +1,23 @@
+# Entornos virtuales
+venv/
+.env/
+
+# Archivos de sistema
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Outputs
+outputs/
+*.html
+
+# Bases de datos locales (opcional)
+# data/raw/datos.db
+
+# Bases de datos y datasets grandes
+data/backup/*.db
+data/processed/*.csv
+
+
